@@ -1,0 +1,1 @@
+export { PageCourseDetail } from "./PageCourseDetail";
